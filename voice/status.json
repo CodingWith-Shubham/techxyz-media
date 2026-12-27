@@ -18,5 +18,10 @@
   "ok": true,
   "voice": "Laomedeia",
   "seconds": 33.4
+ },
+ "open-book-exam": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 39.8
  }
 }
