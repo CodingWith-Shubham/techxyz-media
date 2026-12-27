@@ -1,0 +1,21 @@
+name: Record voice
+on:
+  schedule:
+    # every 10 minutes from 9:30 to 14:20 India time on Sun, Mon, Wed, Fri, then every 4 hours
+    - cron: "*/10 4-8 * * 0,1,3,5"
+    - cron: "40 10-22/4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/voice.py
+        env:
+          SHEET_ID: 1NZpIdU5GzLd6drW-Ni0Mv8Dfm-Bt8qj8eSuFzq1kf8Y
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
