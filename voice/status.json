@@ -1,0 +1,22 @@
+{
+ "boss-chai-puck": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 32.1
+ },
+ "boss-chai-achird": {
+  "ok": true,
+  "voice": "Achird",
+  "seconds": 31.9
+ },
+ "boss-chai-sadachbia": {
+  "ok": true,
+  "voice": "Sadachbia",
+  "seconds": 35.2
+ },
+ "boss-chai-laomedeia": {
+  "ok": true,
+  "voice": "Laomedeia",
+  "seconds": 33.4
+ }
+}
