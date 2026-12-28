@@ -23,5 +23,15 @@
   "ok": true,
   "voice": "Puck",
   "seconds": 39.8
+ },
+ "tanki-overflow": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 32.6
+ },
+ "ai-toll-naka": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 34.6
  }
 }
