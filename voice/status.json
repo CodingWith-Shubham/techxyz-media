@@ -35,18 +35,38 @@
   "seconds": 34.6
  },
  "double-bill": {
-  "ok": false,
-  "error": "429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate",
-  "tries": 0
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 19.6
  },
  "cake-chat": {
-  "ok": false,
-  "error": "429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate",
-  "tries": 0
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 23.6
  },
  "tuition-fees": {
   "ok": true,
   "voice": "Puck",
   "seconds": 38.1
+ },
+ "freelancer-followup": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 40.7
+ },
+ "stock-redline": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 24.8
+ },
+ "gym-register": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 37.7
+ },
+ "das-tools": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 32.9
  }
 }
