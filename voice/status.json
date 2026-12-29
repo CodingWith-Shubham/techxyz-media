@@ -68,5 +68,15 @@
   "ok": true,
   "voice": "Puck",
   "seconds": 32.9
+ },
+ "das-tools-b": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 9.4
+ },
+ "noca-guide": {
+  "ok": false,
+  "error": "429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate",
+  "tries": 0
  }
 }
