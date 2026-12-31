@@ -83,5 +83,15 @@
   "ok": true,
   "voice": "Puck",
   "seconds": 30.9
+ },
+ "prompt-restaurant": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 25.3
+ },
+ "udhaar-khata": {
+  "ok": true,
+  "voice": "Puck",
+  "seconds": 26.8
  }
 }
